@@ -1,0 +1,114 @@
+**Privacy Policy**
+
+*Last updated: June 2026*
+
+This Privacy Policy explains how LCKD ("we", "us", "our") collects, uses, and protects your information when you use the LCKD mobile application ("App").
+
+---
+
+**1. Information We Collect**
+
+*Information you provide directly:*
+
+- Display name
+- Email address (via Sign in with Apple or Google)
+- Body weight, target weight, height
+- Daily calorie and nutrition goals
+- Meal logs (food name, calories, macronutrients, portion size)
+- Hydration logs
+- Activity level and daily step goal
+
+*Information collected automatically:*
+
+- Step count (read from Apple Health with your permission)
+- Body weight and hydration data synced with Apple Health (with your permission)
+- Barcode scan history (scan count per day, stored to enforce free-tier limits)
+- App usage events (screens visited, features used) — via Firebase Analytics
+- Crash reports and performance diagnostics — via Firebase
+
+*Information from third-party sign-in:*
+
+- When you sign in with Apple or Google, we receive a unique user identifier and, optionally, your name and email address. We do not receive your Apple or Google passwords.
+
+---
+
+**2. How We Use Your Information**
+
+We use the information we collect to:
+
+- Provide and personalise the App's core features (meal tracking, weight progress, hydration, step counting)
+- Calculate recommended calorie and macronutrient targets
+- Display your nutrition history and progress charts
+- Manage your subscription status via RevenueCat
+- Send optional push notifications for meal reminders and goal progress (only if you grant permission)
+- Improve the App through aggregated, anonymised analytics
+- Diagnose and fix crashes and technical issues
+
+We do **not** sell your personal data to third parties. We do **not** use your data for advertising purposes.
+
+---
+
+**3. Data Storage and Third-Party Services**
+
+Your data is stored securely using the following third-party services:
+
+| **Service** | **Purpose** | **Privacy Policy** |
+| --- | --- | --- |
+| Firebase (Google) | Authentication, database, analytics, crash reporting | firebase.google.com/support/privacy |
+| RevenueCat | Subscription management and purchase validation | revenuecat.com/privacy |
+| Google Sign-In | Third-party authentication | policies.google.com/privacy |
+| Edamam | Food and nutrition database lookups (barcode scanning) | edamam.com/privacy-policy |
+| Open Food Facts | Supplementary food product database | world.openfoodfacts.org/privacy |
+
+All data transmitted between the App and our servers is encrypted in transit using HTTPS/TLS.
+
+---
+
+**4. Apple HealthKit**
+
+With your explicit permission, the App reads and writes the following data types from Apple Health:
+
+- Step count (read)
+- Body weight (read and write)
+- Dietary water intake (read and write)
+
+Health data is used solely to provide the App's features. We do not share HealthKit data with third parties, use it for advertising, or store it outside your personal account in any identifiable form beyond what is necessary for the App's functionality. This is consistent with Apple's HealthKit guidelines.
+
+---
+
+**5. Data Retention**
+
+We retain your data for as long as your account is active. You may delete your account at any time directly within the App (Settings → Account → Delete account). Account deletion permanently removes your profile, all meal logs, weight history, hydration logs, and any other data associated with your account from our servers. This action is irreversible.
+
+---
+
+**6. Children's Privacy**
+
+The App is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.
+
+---
+
+**7. Your Rights**
+
+Depending on your location, you may have the right to:
+
+- Access the personal data we hold about you
+- Request correction of inaccurate data
+- Request deletion of your data (available directly in the App)
+- Withdraw consent at any time
+
+To exercise any of these rights, please contact us at the email address below.
+
+---
+
+**8. Changes to This Policy**
+
+We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the "Last updated" date at the top of this page. Continued use of the App after changes constitutes acceptance of the updated policy.
+
+---
+
+**9. Contact**
+
+If you have any questions about this Privacy Policy, please contact us at:
+
+**`support@lckd.app`**
